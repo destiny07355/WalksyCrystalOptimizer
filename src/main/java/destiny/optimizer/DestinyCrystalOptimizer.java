@@ -1,8 +1,8 @@
-package walksy.optimizer;
+package destiny.optimizer;
 
 import net.fabricmc.api.ClientModInitializer;
 
-public class WalksyCrystalOptimizer implements ClientModInitializer {
+public class DestinyCrystalOptimizer implements ClientModInitializer {
 
     private static Optimizer optimizer;
 
@@ -15,3 +15,4 @@ public class WalksyCrystalOptimizer implements ClientModInitializer {
         return optimizer;
     }
 }
+

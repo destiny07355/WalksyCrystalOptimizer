@@ -1,24 +1,32 @@
 {
   "schemaVersion": 1,
-  "id": "walksycrystaloptimizer",
+  "id": "destinycrystaloptimizer",
   "version": "${version}",
 
-  "name": "Walksy Optimizer",
-  "description": "Allows you to place crystals much faster",
+  "name": "Destiny Crystal Optimizer",
+  "description": "Fast crystal placement, anti-cheat server guard, and combat modules for Crystal PvP. Private server use only.",
   "authors": [
-    "Walksy"
+    "Destiny"
   ],
   "contact": {
-    "homepage": "https://github.com/Walksy"
+    "homepage": "https://github.com/Destiny"
   },
   "icon": "assets/optimizer/icon.png",
+  "license": "MIT",
   "environment": "client",
   "entrypoints": {
     "client": [
-      "walksy.optimizer.WalksyCrystalOptimizer"
+      "destiny.optimizer.DestinyCrystalOptimizer"
     ]
   },
   "mixins": [
     "crystaloptimizer.mixins.json"
-  ]
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
 }
+

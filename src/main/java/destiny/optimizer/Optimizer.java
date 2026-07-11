@@ -1,4 +1,4 @@
-package walksy.optimizer;
+package destiny.optimizer;
 
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.network.PlayerListEntry;
@@ -97,13 +97,11 @@ public class Optimizer {
         return this.hitCount < this.getPacketLimit();
     }
 
-    //I don't even remember what this does...
     private int getPacketLimit() {
         int ping = this.getPing();
         return (ping < 50) ? 1 : 2;
     }
 
-    //probably taken from meteor
     private int getPing() {
         if (client.getNetworkHandler() == null || this.client.player == null) {
             return 0;

@@ -1,12 +1,13 @@
 {
   "required": true,
-  "package": "walksy.optimizer.mixin",
-  "compatibilityLevel": "JAVA_8",
+  "package": "destiny.optimizer.mixin",
+  "compatibilityLevel": "JAVA_21",
   "client": [
     "ClientPlayerEntityMixin",
     "EndCrystalItemMixin",
     "ItemStackMixin",
-    "MinecraftClientMixin"
+    "MinecraftClientMixin",
+    "ClientPlayNetworkHandlerMixin"
   ],
   "injectors": {
     "defaultRequire": 1
